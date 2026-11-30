@@ -23,4 +23,4 @@ I build the pieces that connect SAP to the outside world, and the tools that mak
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · dimitriskyriakou14@gmail.com
+[LinkedIn](https://www.linkedin.com/in/dimitrios-kyriakou-637b34bb) · dimitriskyriakou14@gmail.com
