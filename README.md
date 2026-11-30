@@ -17,10 +17,6 @@ I build the pieces that connect SAP to the outside world, and the tools that mak
 
 **Currently expanding into:** `SAP Fiori` · `OData (SEGW)` · `SAPUI5`
 
-### Selected work
-
-- 🚗 **[abap-opencar-api](https://github.com/dimitriskyriakou14-del/abap-opencar-api)**: ABAP client for the Greek open vehicle registry API, with rate limiting and JSON mapping
-
 ### Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/dimitrios-kyriakou-637b34bb) · dimitriskyriakou14@gmail.com
